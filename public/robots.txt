@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Private / non-indexable portal routes
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /become-a-member
+Disallow: /member-dashboard
+
+Sitemap: https://brckn.org/sitemap.xml

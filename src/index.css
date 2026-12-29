@@ -1,0 +1,341 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-royal: #1244a6;
+  --color-royal-deep: #0c2e73;
+  --color-royal-mid: #1d63d8;
+  --color-blue-bright: #1550b8;
+  --color-blue-sky: #2563eb;
+  --color-purple-accent: #5b2ca0;
+  --color-silver-ash: #eef2f9;
+  --color-gold: #f5c518;
+  --color-gold-bright: #ffd84d;
+  --color-gold-deep: #d9a400;
+}
+
+@layer base {
+  html {
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #0c2e73;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f5c518;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  /* Vibrant, luminous Royal Blue sticky navigation — crisp & dignified */
+  .glass-nav {
+    background: rgba(12, 46, 115, 0.92);
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    border-bottom: 1.5px solid rgba(255, 216, 77, 0.5);
+    box-shadow: 0 10px 30px rgba(12, 46, 115, 0.24);
+  }
+
+  .glass-nav-scrolled {
+    background: rgba(12, 46, 115, 0.97);
+    backdrop-filter: blur(22px) saturate(155%);
+    -webkit-backdrop-filter: blur(22px) saturate(155%);
+    border-bottom: 1.5px solid rgba(255, 216, 77, 0.78);
+    box-shadow: 0 14px 36px rgba(12, 46, 115, 0.34);
+  }
+
+  .glass-dropdown {
+    background: #103f9a;
+    border: 1.5px solid rgba(255, 216, 77, 0.58);
+    box-shadow:
+      0 22px 52px rgba(12, 46, 115, 0.42),
+      inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  }
+
+  /* Clean translucent Royal Blue glass panels so hero photography shines brightly */
+  .glass-panel-dark {
+    background: rgba(12, 46, 115, 0.62);
+    backdrop-filter: blur(14px) saturate(135%);
+    -webkit-backdrop-filter: blur(14px) saturate(135%);
+    border: 1.5px solid rgba(255, 216, 77, 0.55);
+    box-shadow:
+      0 22px 58px rgba(12, 46, 115, 0.34),
+      inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  }
+
+  .glass-panel-light {
+    background: #f5f8fd;
+    border: 1px solid rgba(18, 68, 166, 0.16);
+    box-shadow:
+      0 18px 42px rgba(18, 68, 166, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  }
+
+  /* Bright translucent cards on Royal Blue / Vibrant Blue showcase surfaces */
+  .glass-card-dark {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px) saturate(135%);
+    -webkit-backdrop-filter: blur(12px) saturate(135%);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    box-shadow:
+      0 14px 32px rgba(12, 46, 115, 0.22),
+      inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-card-dark:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 216, 77, 0.85);
+    box-shadow:
+      0 20px 44px rgba(12, 46, 115, 0.32),
+      inset 0 1px 0 rgba(255, 216, 77, 0.45);
+  }
+
+  /* Crisp luminous Vibrant Blue feature card */
+  .glass-card-blue {
+    background: linear-gradient(155deg, #1956c4 0%, #1244a6 100%);
+    border: 1.5px solid rgba(255, 216, 77, 0.45);
+    box-shadow:
+      0 16px 38px rgba(12, 46, 115, 0.26),
+      inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-card-blue:hover {
+    transform: translateY(-4px);
+    border-color: #ffd84d;
+    box-shadow:
+      0 22px 48px rgba(18, 68, 166, 0.38),
+      inset 0 1px 0 rgba(255, 216, 77, 0.45);
+  }
+
+  .glass-card-light {
+    background: #ffffff;
+    border: 1px solid rgba(18, 68, 166, 0.15);
+    box-shadow:
+      0 12px 28px rgba(18, 68, 166, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 1);
+    transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-card-light:hover {
+    transform: translateY(-4px);
+    border-color: #1d63d8;
+    box-shadow:
+      0 18px 40px rgba(18, 68, 166, 0.15),
+      inset 0 1px 0 rgba(255, 255, 255, 1);
+  }
+
+  /* Static variant without hover lift for non-clickable annual cards */
+  .glass-card-light-static {
+    background: #ffffff;
+    border: 1px solid rgba(18, 68, 166, 0.14);
+    box-shadow: 0 10px 26px rgba(18, 68, 166, 0.06);
+  }
+
+  /* Crisp Glass Buttons */
+  .glass-btn {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1.5px solid rgba(255, 255, 255, 0.48);
+    color: #ffffff;
+    box-shadow:
+      0 8px 22px rgba(12, 46, 115, 0.2),
+      inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.26);
+    border-color: #ffd84d;
+    box-shadow: 0 12px 28px rgba(12, 46, 115, 0.3);
+  }
+
+  /* Bright Luminous Radiant Gold Glass Button */
+  .glass-btn-gold {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #ffe26a 0%, #f5c518 65%, #e8b000 100%);
+    border: 1.5px solid rgba(255, 255, 255, 0.85);
+    color: #0c2e73;
+    font-weight: 700;
+    box-shadow:
+      0 10px 26px rgba(245, 197, 24, 0.38),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      filter 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-btn-gold:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+    box-shadow: 0 14px 32px rgba(245, 197, 24, 0.52);
+  }
+
+  /* Dominant Royal Blue Action Button */
+  .glass-btn-royal {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #1d63d8 0%, #1244a6 100%);
+    border: 1.5px solid rgba(255, 216, 77, 0.7);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow:
+      0 10px 24px rgba(18, 68, 166, 0.3),
+      inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-btn-royal:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #2563eb 0%, #1956c4 100%);
+    border-color: #ffd84d;
+    box-shadow: 0 14px 32px rgba(29, 99, 216, 0.42);
+  }
+
+  /* Subtle hairline accent */
+  .gold-hairline {
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      #f5c518 50%,
+      transparent 100%
+    );
+  }
+
+  .gold-hairline-left {
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      #f5c518 0%,
+      #ffd84d 55%,
+      transparent 100%
+    );
+  }
+
+  .royal-purple-trim {
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      #1244a6 0%,
+      #1d63d8 65%,
+      rgba(91, 44, 160, 0.7) 100%
+    );
+  }
+
+  /* Clean Architectural Surfaces — Dominant Royal Blue & Vibrant Blue */
+  .royal-surface-grid {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.075) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.075) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .royal-double-bg {
+    background-color: #103f9a;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.075) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.075) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  /* Luminous Vibrant Blue Architectural Surface — pairs seamlessly with Royal Blue */
+  .blue-double-bg {
+    background-color: #1550b8;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  /* Airy luminous ice-silver grid for light sections */
+  .ash-surface-grid {
+    background-color: #f3f6fc;
+    background-image:
+      linear-gradient(to right, rgba(18, 68, 166, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(18, 68, 166, 0.045) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eef2f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #1244a6;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1d63d8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

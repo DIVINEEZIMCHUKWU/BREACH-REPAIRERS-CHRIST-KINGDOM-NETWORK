@@ -1,0 +1,6 @@
+{
+  "name": "Breach Repairers Christ Kingdom Network Inc. (BRCKN)",
+  "description": "Official website of Breach Repairers Christ Kingdom Network Inc. (BRCKN) — Healing men into their uniqueness in Christ as witnesses through discipleship, restoration, humanitarian service, education, and global Kingdom advancement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
